@@ -18,3 +18,11 @@
     - 'Hello' receives $0, others starting with 'h' or 'H' recieves $20 and any other greetings receives $100
     - The program is case insensitive and the amount received are printed in the terminal
     - Run Command: `python exercises/bank/bank.py`
+
+4. coke.py
+    - Starts with a coke due amout of $50.
+    - Accept only three coin denominations: 5, 10, 25
+    - Continue accepting until the user/customer has paid the coke amount
+    - Display the total amount that has been paid and the due amount after each coin.
+    - Display the change owed if the customer pays more than $50
+    - Run Command: `python exercises/coke/coke.py`
