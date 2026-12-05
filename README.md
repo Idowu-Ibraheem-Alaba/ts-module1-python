@@ -48,5 +48,15 @@
     - The csv file must be in the scores directory inside the exercises directory.
     - A sample scores.csv is placed inside the scores directory.
 
+8. gradebook.py
+    - Take a csv file name as input.
+    - reads every students with the DictReader from csv library.
+    - Skips the row in which the score isn't a number
+    - Assign grades to the scores encounter A 90+, B 80+, C 70+, D 60+, F below
+    - Output a csv file with field names name, score and grade filled with the students names, score and the assigned grade
+    - Display the students counts, mean, median, highest score and lowest score
+    - The csv created is created inside the gradebook folder and the csv files to be passed to the program must be in the gradebook folder or children folder inside the gradebook folder
+
+
 
 

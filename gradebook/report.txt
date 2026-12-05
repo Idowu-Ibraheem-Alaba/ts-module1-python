@@ -1,0 +1,12 @@
+name,score,grade
+Ada,91,A
+Tolu,78,C
+Chi,85,B
+Emeka,64,D
+Jane,78,C
+Scofield,99,A
+Brenner,20,F
+Tom,60,D
+Jake,89,B
+Sully,100,A
+Steve,0,F
