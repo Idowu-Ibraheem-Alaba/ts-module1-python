@@ -1,0 +1,17 @@
+[project]
+name = "ts-module1-python"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Idowu Ibraheem", email = "ibraheemidowu851@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+ts-module1-python = "ts_module1_python:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
