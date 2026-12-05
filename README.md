@@ -26,3 +26,9 @@
     - Display the total amount that has been paid and the due amount after each coin.
     - Display the change owed if the customer pays more than $50
     - Run Command: `python exercises/coke/coke.py`
+
+5. fuel.py
+    - Ask for a fraction e.g 3/4
+    - Find the percentage equivalent i.e inputed_fraction X 100
+    - Display 'E' if the percentage is less than or equal to 1%, 'F' if the percentage is greater than or equal to 99% otherwise it prints the actual percentage
+    - Run Command: `python exercises/fuel/fuel.py`
