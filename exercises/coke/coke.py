@@ -16,11 +16,11 @@ Amount Paid: ${amount_received}
 Remaining Amount: ${remaining_amount}
             """
             if remaining_amount <= 0:
-                print('Payment Successful🎉'.upper())
+                print('Payment Successful'.upper())
                 if remaining_amount == 0:
                     ...
                 else:
-                    print(f"Your change is ${abs(remaining_amount)}")
+                    print(f"Your change is ${abs(remaining_amount)}".upper())
                 break
             else:
                 print(message)

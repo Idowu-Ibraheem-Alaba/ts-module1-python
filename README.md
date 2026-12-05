@@ -32,3 +32,12 @@
     - Find the percentage equivalent i.e inputed_fraction X 100
     - Display 'E' if the percentage is less than or equal to 1%, 'F' if the percentage is greater than or equal to 99% otherwise it prints the actual percentage
     - Run Command: `python exercises/fuel/fuel.py`
+
+6. lines.py
+    - Ask user to input a file name or path to the file
+    - Read and display the number of code lines in the file i.e comments, newline and a blank line are not counted
+    - Display a message showing the number of code lines counted
+    - Works for both absolute or relative path
+    - Run Command: `python exercises/lines/lines.py`
+
+
