@@ -4,13 +4,15 @@
 
 ## Programs
 
+## All Run Command must be executed in the ts-module1-python directory
+
 1. indoor.py
     - Asks user for a text a print the same text in lowercase
     - Run Command: `python exercises/indoor/indoor.py`
 
 2. tip.py
     - Asks user to input a meal price followed by the tip percentage.
-    - Prints the meal price, tip percentage and the amount equivalence of the tip percentage calculated from the meal price
+    - Prints the meal price, tip percentage and the amount equivalence of the tip percentage calculated from the meal price.
     - Run Command:: `python exercises/tip/tip.py`
 
 3. bank.py
@@ -39,5 +41,12 @@
     - Display a message showing the number of code lines counted
     - Works for both absolute or relative path
     - Run Command: `python exercises/lines/lines.py`
+
+7. scores.py
+    - Ask the user to input a csv file name.
+    - Calculates and display the mean, median, top and bottom students.
+    - The csv file must be in the scores directory inside the exercises directory.
+    - A sample scores.csv is placed inside the scores directory.
+
 
 
